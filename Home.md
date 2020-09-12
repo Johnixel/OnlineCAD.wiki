@@ -14,7 +14,9 @@ At Johnixel.Media, we have suggestion boxes which we take seriously. We reflect 
 * Anyone in search of assistance can contact us via a ticket unless a channel is already dedicated toward that category, then they must use the relevant 
   category.
 * We require that the administration team provide us with the necessary Discord Integration webhooks. There are two channels that will need to be dedicated to the OnlineCAD. One for all emergency notifications and another for all general notifications.
-* We require a copy of your server logo for the use of the OnlineCAD
+* We require a copy of your server logo for the use of the OnlineCAD.
+* Your LEO heads take on the responsibility of accepting your police into LEO and for setting subdivisions.
+* Your LEO heads will be given an LEO Administrative role so they can accept and deny persons into the police force.
 
 Understand that this OnlineCAD system, by no means, becomes your property to take when subscribed. 
 
