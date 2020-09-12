@@ -53,10 +53,10 @@ Click the "plus" on the left pane to show the Civ-Creation popup. Now fill out t
 ### Bank
 
 1. Click on your character of choice's name followed by: "BANK"
-  a) Account Management - *Withdraw and deposit cash to and from the bank*
-  b) Balance - *View your cash and bank statistics*
-  C) Solo Roleplay - *Pay for gas, car sevicing, groceries, parking, a haircut and a tattoo*
-  d) Send Money - *Send money to other civilians. REMEMVER: You must first withdraw cash into your hands to pay someone*
-  e) Business - *Charge a civilian $x as a Business, provided with a description*
-  f) History - *View your bank statements*
-  g) Apply for a Loan - *Apply for a loan. It will be accepted automatically within 6h. You can only have one loan active at a time and can only withdraw six figures at a time.
+  * a) Account Management - *Withdraw and deposit cash to and from the bank*
+  * b) Balance - *View your cash and bank statistics*
+  * C) Solo Roleplay - *Pay for gas, car sevicing, groceries, parking, a haircut and a tattoo*
+  * d) Send Money - *Send money to other civilians. REMEMVER: You must first withdraw cash into your hands to pay someone*
+  * e) Business - *Charge a civilian $x as a Business, provided with a description*
+  * f) History - *View your bank statements*
+  * g) Apply for a Loan - *Apply for a loan. It will be accepted automatically within 6h. You can only have one loan active at a time and can only withdraw six figures at a time.
