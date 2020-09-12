@@ -21,3 +21,70 @@ Understand that this OnlineCAD system, by no means, becomes your property to tak
 Refer to [our website](https://www.johnixel.media/fivem-onlinecad) for screenshots.
 
 _- John H. - Johnixel.Media OnlineCAD Developer_
+
+
+### LOGIN
+
+* When registering a new account with us, you must first "request an account". From there, a server owner will have the duty to accept you into the database.
+* Credentials:
+   * Email.
+   * Discord ID.
+   * Server of Choice.
+   * Password.
+
+
+### ADMINISTRATION
+
+* Server Management | Set your own custom logo for your server and many other features. Refer to 'Discord Integration".
+* Account Management | Manage user accounts and approve them for department access.
+* Pending Accounts | Approve accounts that have just been registered.
+
+
+### DEPARTMENTS
+
+* Law Enforcement.
+   * Highway Patrol.
+   * General Duties.
+    * Citations:
+      * Name
+      * Plate
+      * Location
+      * Offence(s)
+      * Ticket Cost
+      * Signature
+      * Urban/Rural
+      * Zones
+      * Violation Type
+      * Reading Type
+      * Travel Direction
+      * Defendant Type
+      * Mile Market
+      * Had Been Drinking [YES/NO]
+      * Commercial Vehicle [YES/NO]
+* Park Ranger.
+* Civilian Operations.
+   * Civilian | Create characters, assign vehicles, register firearms, pay tickets, view offence history, view purchase record, view bank records, pay 
+     other
+   * characters, charge players as though you were a business, apply for a loan and setup your other licenses.
+   * HPC Towing | Create new callouts and take callouts from Dispatch.
+   * Market | Buy and sell items on "Ebay" to other characters. Contact them over Discord.
+   * Security | Head out to some private properties and protect your local neighborhood with a on-duty and reporting system.
+   * Go Postal | Go on-duty as a postal service employee.
+   * Online Store | Purchase vehicular products listed by other companies within your economy.
+   * Black Market | Purchase illegal goods and services.
+* Dispatching.
+* 9-1-1 Communications.
+* Fire/EMS.
+
+
+### DISCORD INTEGRATION
+
+* 911 Discord Webhooking.
+   * 911 calls are sent through to a dedicated discord channel of your choice.
+   * Request EMS backups, sent thought to Discord.
+   * Request FD backups, sent thought to Discord.
+* General Discord Webhooking Boosts.
+   * Get notified when you're accepted in a general boost.
+* Penal-Code linking.
+* AOP ZONE Map.
+* View your own set of police codes.
