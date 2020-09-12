@@ -66,6 +66,7 @@ _- John H. - Johnixel.Media OnlineCAD Developer_
 * Civilian Operations.
    * Civilian | Create characters, assign vehicles, register firearms, pay tickets, view offence history, view purchase record, view bank records, pay 
      other
+   * Bank Management | Assign people you trust to monitor banks and approve loans in your server.
    * characters, charge players as though you were a business, apply for a loan and setup your other licenses.
    * HPC Towing | Create new callouts and take callouts from Dispatch.
    * Market | Buy and sell items on "Ebay" to other characters. Contact them over Discord.
